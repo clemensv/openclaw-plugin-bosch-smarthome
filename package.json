@@ -25,7 +25,7 @@
   "devDependencies": {
     "openclaw": "latest",
     "typescript": "^7.0.2",
-    "vitest": "^5.1.1"
+    "vitest": "^5.1.2"
   },
   "openclaw": {
     "extensions": [
