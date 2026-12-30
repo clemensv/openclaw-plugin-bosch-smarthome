@@ -20,7 +20,7 @@
   },
   "dependencies": {
     "typebox": "^1.4.12",
-    "bosch-smart-home-bridge": "^1.8.1"
+    "bosch-smart-home-bridge": "^1.8.3"
   },
   "devDependencies": {
     "openclaw": "latest",
